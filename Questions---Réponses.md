@@ -32,10 +32,9 @@ Désordre à donner pour assemblage :
 3. return nombre * nombre  
 4. ;  
   
-  
+ Autres questions possibles :  
+ 
 * Quelles les différences entre JAVA et JAVASCRIPT?
 * Comment lié un fichier JAVASCRIPT à un fichier HTML?
 * Es-que le JAVASCRIPT est utilisé dans la vie de tout les jours?
-
 * qu'elle est le but de la fonction "alert"?
-*
