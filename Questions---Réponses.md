@@ -35,7 +35,7 @@ Désordre à donner pour assemblage :
  Autres questions possibles :  
  
 * Quelles sont les différences entre JAVA et JAVASCRIPT? 
-Réponse : JavaScript est un langage front end, Java est un langage back end 
+Réponse : JavaScript est un langage front end, Java est un langage back end.Le seul pooint commun c'est qu'ils sont tout les deux de type C. Le nom d'origine de JavaScript était _LiveScript_, il a peut-être été modifié pour bénéficier de la notoriété de Java.
 
 * Comment lié un fichier JAVASCRIPT à un fichier HTML?
 * Es-que le JAVASCRIPT est utilisé dans la vie de tout les jours?
