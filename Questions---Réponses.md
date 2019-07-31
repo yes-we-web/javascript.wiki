@@ -34,7 +34,9 @@ Désordre à donner pour assemblage :
   
  Autres questions possibles :  
  
-* Quelles les différences entre JAVA et JAVASCRIPT?
+* Quelles sont les différences entre JAVA et JAVASCRIPT? 
+Réponse : JavaScript est un langage front end, Java est un langage back end 
+
 * Comment lié un fichier JAVASCRIPT à un fichier HTML?
 * Es-que le JAVASCRIPT est utilisé dans la vie de tout les jours?
 * qu'elle est le but de la fonction "alert"?
