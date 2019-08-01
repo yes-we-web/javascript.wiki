@@ -3,7 +3,7 @@
 ## Pour l'uttilisateur.
 
 * Sa portabilité (presque tous les supports numérique comprennent ce language).
-* Permet de prendre en compte les intéractions avec l'uttilisateur  du site ou de l'application ce qui n'est pas négligeable de nos jours a l'heure ou le mobile first et des sites responsive.
+* Permet de prendre en compte les intéractions avec l'uttilisateur  du site ou de l'application ce qui n'est pas négligeable de nos jours. A l'heure ou le mobile first et des sites responsive.
 * La sécurité JavaScript a été conçu pour limiter (presque) complètement les risques pour le visiteur. 
 * plus de 90% d'utiliseurs ont des navigateurs qui peuvent lire et interpréter le JavaScript.
 * Vitesse - Les fonctions du JavaScript ne doivent pas attendre pour des réponses de leur serveurs pour agir, ce qui accélère l'ouverture des sites web.   
