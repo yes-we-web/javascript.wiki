@@ -20,7 +20,7 @@
 * Les navigateurs web sont extrêmement éfficaces pour le traduire grace a _Ajax_  et _Comet_,qui sont des logiciel qui permettent a JavaScript de mettre à jour une page sans la recharger entièrement en envoyant des requètes au dépot distant,et en téléchargeant et en chargeant les fichiers.
 
 
-## Les réstrictions
+## Exemples de réstrictions
 
 * JavaScript applique certaines réstrictions qui sont a la fois des avantages et des inconvénients ,en effet par exemple avec Javascript:
  - l'uttilisateur ne pourra pas lire ou écrire des fichiers arbitraires sur le disque dur, les copier ou exécuter des programmes car il n'a pas d'accès direct aux fonctions du système d'exploitation.
@@ -31,9 +31,7 @@ Néanmoins ces  réstrictions sont faite pour la sécurité des informations pri
 
 
 
-Source principale
-***
-:http://javascript.info/js
+Source principale: http://javascript.info/js
 
 
 
