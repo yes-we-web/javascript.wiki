@@ -4,10 +4,10 @@
 
 ## Pour l'utilisateur.
 
-* La sécurité car du JavaScript ne permet pas de lire et d'écrire sur le disque dur du visiteur (en dehors des cookies) et du serveur ce qui limite presque complètement les risques pour le visiteur. 
+* La sécurité car JavaScript ne permet pas de lire et d'écrire sur le disque dur du visiteur (en dehors des cookies) et du serveur ce qui limite presque complètement les risques pour le visiteur. 
 * Plus de 90% d'utiliseurs ont des navigateurs qui peuvent lire et interpréter le JavaScript,selon le  navigateur il y a un moteur JavaScript intégrée par exemple _SpiderMonkey_ pour Firefox, _V8_ pour Chrome et Opera, _ChakraCore_ pour Microsoft Edge, _Nitro_ et _SquirrelFis_ pour Safari.
 * Peut-être désactivé a tous moment par l'utilisateur (il suffit que l'uttilisateur désactive le logiciel).
-*Rappel de données déja entrée«stockage local».
+* «stockage local» qui est un rappel de données déja entrée sur un site .
 
 
 ## Pour le développeur.
@@ -29,7 +29,7 @@ Néanmoins ces  réstrictions sont faite pour la sécurité des informations pri
 
 
 
-
+Source principale:http://javascript.info/js
 
 
 
